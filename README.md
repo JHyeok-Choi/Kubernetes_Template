@@ -1,2 +1,3 @@
 # Kubernetes_Template
-k8s test for CKA
+
+kubernetes 개인 공부용

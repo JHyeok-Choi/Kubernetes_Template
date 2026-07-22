@@ -1,0 +1,28 @@
+controller:
+  kind: DaemonSet
+
+  hostNetwork: true
+
+  dnsPolicy: ClusterFirstWithHostNet
+
+  ingressClassResource:
+    name: nginx
+    enabled: true
+    default: true
+
+  ingressClass: nginx
+
+  service:
+    enabled: false
+
+  admissionWebhooks:
+    enabled: true
+
+  metrics:
+    enabled: true
+
+  config:
+    use-forwarded-headers: "true"
+
+defaultBackend:
+  enabled: false
